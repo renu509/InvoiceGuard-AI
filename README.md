@@ -75,7 +75,7 @@ Invoices with detected issues are flagged for human verification.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/renu509/InvoiceGuard-AI
 cd InvoiceGuardAI
 ```
 
